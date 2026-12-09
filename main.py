@@ -68,10 +68,17 @@ class PterodactylBot(commands.Bot):
 
     async def setup_hook(self):
 
+        # Fail closed: never start commands that depend on encrypted credentials
+        # when the encryption key/database cannot be initialized safely.
         try:
             credentials_db.init_db()
-        except Exception as exc:
-            log.error(f"Failed to init credentials DB: {exc}")
+        except Exception:
+            log.critical(
+                "Credential storage initialization failed. Bot startup is stopping "
+                "to protect existing encrypted credentials.",
+                exc_info=True,
+            )
+            raise
 
         cogs = [
             "cogs.help",
