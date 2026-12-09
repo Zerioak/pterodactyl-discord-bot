@@ -19,6 +19,8 @@ PTERODACTYL_API_KEY: str    = os.getenv("PTERODACTYL_API_KEY", "")
 PTERODACTYL_CLIENT_KEY: str = os.getenv("PTERODACTYL_CLIENT_KEY", "")
 
 # ── Credential encryption (Fernet) for /manage-your user keys ───────────────
+# Optional: credentials_db.py generates and persists a unique key on first run.
+# Existing CREDENTIAL_ENCRYPTION_KEY environment values remain supported.
 CREDENTIAL_ENCRYPTION_KEY: str = os.getenv("CREDENTIAL_ENCRYPTION_KEY", "")
 
 # Optional: force panel API generation — leave empty for auto-detect
