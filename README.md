@@ -86,6 +86,7 @@ The bot automatically generates a secure encryption key on the first startup. No
 - Never upload the key to GitHub.
 
 **Automatic generation. No manual configuration required.**
+
 ---
 
 ### `.env` example
