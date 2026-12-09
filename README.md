@@ -67,6 +67,27 @@ cp .env.example .env
 nano .env                        # or use any editor
 ```
 
+## 🔑 Automatic Encryption Key Generation
+
+The bot automatically generates a secure encryption key on the first startup. No manual setup is required.
+
+- Automatically generates `CREDENTIAL_ENCRYPTION_KEY`.
+- Saves the key in `data/credential_encryption.key`.
+- Reuses the same key on every restart.
+- Generates a unique key for each installation.
+- Encrypts users' Pterodactyl API keys before storing them.
+- Supports existing `CREDENTIAL_ENCRYPTION_KEY` environment variables.
+
+**Important:**
+- Never delete or share the encryption key.
+- Keep the encryption key and database together.
+- Use persistent storage for the `data/` folder.
+- If the database exists but its encryption key is missing, the bot stops safely.
+- Never upload the key to GitHub.
+
+**Automatic generation. No manual configuration required.**
+---
+
 ### `.env` example
 
 ```env
