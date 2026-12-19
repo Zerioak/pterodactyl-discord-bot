@@ -258,11 +258,15 @@ Version is **auto-detected**. Override with `PANEL_VERSION=1` or `2` if needed.
 
 ---
 
-## 🤖 Invite PteroHub
+## 🌐 Official Links
 
-[Add PteroHub to Discord](https://discord.com/oauth2/authorize?client_id=1580248800193159170&permissions=10256&integration_type=0&scope=bot)
+| Resource | Link |
+|----------|------|
+| 🤖 Invite Bot | [Add PteroHub to Discord](https://discord.com/oauth2/authorize?client_id=1580248800193159170&permissions=10256&integration_type=0&scope=bot) |
+| 🌍 Website | [pterohub.illumicore.qzz.io](https://pterohub.illumicore.qzz.io) |
+| 💬 Support Server | [Join Discord](https://discord.gg/QCPxrJ932s) |
+| 📂 GitHub | [PteroHub Repository](https://github.com/Zerioak/pterodactyl-discord-bot) |
 
-[🌍 Website](https://pterohub.illumicore.qzz.io) · [💬 Support Server](https://discord.gg/QCPxrJ932s)
 ---
 
 ## 📄 License
